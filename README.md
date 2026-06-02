@@ -1,0 +1,2 @@
+# golsys
+Syslog implementation
